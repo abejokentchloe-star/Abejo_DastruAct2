@@ -1,0 +1,7 @@
+C:\Users\ACT-STUDENT\Desktop\Abejo_Activity2\bin\Debug\Abejo_Activity2.exe.config
+C:\Users\ACT-STUDENT\Desktop\Abejo_Activity2\bin\Debug\Abejo_Activity2.exe
+C:\Users\ACT-STUDENT\Desktop\Abejo_Activity2\bin\Debug\Abejo_Activity2.pdb
+C:\Users\ACT-STUDENT\Desktop\Abejo_Activity2\obj\Debug\Abejo_Activity2.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\Abejo_Activity2\obj\Debug\Abejo_Activity2.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\Abejo_Activity2\obj\Debug\Abejo_Activity2.exe
+C:\Users\ACT-STUDENT\Desktop\Abejo_Activity2\obj\Debug\Abejo_Activity2.pdb

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Abejo_Activity2", "Abejo_Activity2.csproj", "{DF162C35-3FF8-4C17-A4CE-1DC3FE949E46}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DF162C35-3FF8-4C17-A4CE-1DC3FE949E46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF162C35-3FF8-4C17-A4CE-1DC3FE949E46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF162C35-3FF8-4C17-A4CE-1DC3FE949E46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF162C35-3FF8-4C17-A4CE-1DC3FE949E46}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4D783964-5D8B-41E9-9AE5-DBC96BAD3C50}
+	EndGlobalSection
+EndGlobal
